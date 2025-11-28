@@ -2,6 +2,8 @@
 
 Este projeto realiza uma análise estatística comparativa da população de cidades entre as regiões **Sudeste** e **Nordeste** do Brasil utilizando o **teste t de Student**.
 
+![Estatísticas Descritivas](images/estatisticas_descritivas.png)
+
 ## 📊 Objetivo
 
 Verificar se existe diferença estatisticamente significativa entre as médias populacionais das cidades das regiões Sudeste e Nordeste do Brasil.
@@ -48,12 +50,19 @@ python main.py
 - **Variante utilizada**: `equal_var=False` (teste de Welch, não assume variâncias iguais)
 
 ### 2. Estatísticas Descritivas
+
 - Média, mediana, desvio padrão
 - Valores mínimo e máximo
 - Quartis (25%, 50%, 75%)
 - Contagem de cidades por região
 
-### 3. Visualizações Geradas
+### 3. Análise de Normalidade
+
+Os gráficos Q-Q abaixo mostram os desvios da normalidade nas distribuições:
+
+![Gráficos Q-Q](images/grafico_qq.png)
+
+### 4. Visualizações Geradas
 
 #### a) Boxplot com Escala Logarítmica
 - Mostra a distribuição completa dos dados
@@ -75,7 +84,13 @@ python main.py
 - Ajuda a identificar assimetria na distribuição
 - Útil para entender o impacto de outliers
 
+## 📊 Resultados do Teste
+
+![Resultados do Teste t](images/resultados_teste.png)
+
 ## 🔍 Interpretação dos Resultados
+
+![Interpretação e Limitações](images/interpretacao_limitacoes.png)
 
 ### Por que tantos outliers?
 
